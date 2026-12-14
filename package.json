@@ -1,0 +1,12 @@
+﻿{
+  "name": "create-heat",
+  "version": "3.1.1",
+  "description": "Scaffold a new Heat universal web & mobile app",
+  "type": "module",
+  "bin": {
+    "create-heat": "./index.js"
+  },
+  "keywords": ["heat", "rust", "oxc", "framework", "cli"],
+  "author": "nanoA1",
+  "license": "MIT"
+}
