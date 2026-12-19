@@ -1,10 +1,10 @@
-﻿#!/usr/bin/env node
+#!/usr/bin/env node
 import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline/promises';
 import { execSync } from 'node:child_process';
 
-const HEAT_VERSION = '3.1.1';
+const HEAT_VERSION = '3.6.0';
 const RELEASE_ZIP = ['https:', '', 'github.com', 'nanoA1', 'heat', 'releases', 'latest', 'download', 'Heat-CLI-Windows-v3.1.1.zip'].join('/');
 
 async function main() {
